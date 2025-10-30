@@ -42,28 +42,27 @@ Install [`zig`](https://ziglang.org/learn/getting-started/).
 ## Setup Steps
 
 ### 1. Clone the repository
-```bash
+```shell
 git clone git@github.com:elixir-lang/expert.git
 ```
 
 ### 2. Enter the project directory
-```bash
+```shell
 cd expert
 ```
 
 ### 3. Fetch dependencies
-```bash
+```shell
 just deps forge
 just deps engine
 just deps expert
 ```
 
 ### 4. Build the project
-```bash
+```shell
 just release-local
 ```
 
-Once all steps are completed, the project will be fully built and ready to run.
 If things complete successfully, you will then have a release in your
 `apps/expert/burrito_out` directory. If you see errors, please file a
 bug.
